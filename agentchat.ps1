@@ -139,7 +139,7 @@ function Save-ChatMessage {
 
     if ($Script:Config.chat_history.enabled -and $Script:CurrentSessionFile) {
         $timestamp = Get-Date -Format "HH:mm:ss"
-        $entry = "[$timestamp] $Speaker: $Message`n"
+        $entry = "[$timestamp] ${Speaker}: ${Message}`n"
         try {
             Add-Content -Path $Script:CurrentSessionFile -Value $entry
         } catch {
