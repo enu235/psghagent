@@ -1,0 +1,39 @@
+{
+  "version": "1.0.0",
+  "mcp": {
+    "mode": "mock",
+    "server_url": "https://mcp.internal.acme.local",
+    "use_windows_sso": true,
+    "timeout_seconds": 30
+  },
+  "ui": {
+    "theme": "dark",
+    "window_width": 800,
+    "window_height": 700,
+    "font_name": "Consolas",
+    "font_size": 10,
+    "center_window": true
+  },
+  "updates": {
+    "auto_update": true,
+    "check_on_startup": true,
+    "git_remote": "origin",
+    "git_branch": "main"
+  },
+  "agent": {
+    "name": "myagent",
+    "timeout_seconds": 60,
+    "max_retries": 3
+  },
+  "chat_history": {
+    "enabled": true,
+    "save_location": "logs",
+    "max_history_files": 30,
+    "include_timestamp": true
+  },
+  "logging": {
+    "enabled": true,
+    "level": "INFO",
+    "log_file": "logs/app.log"
+  }
+}

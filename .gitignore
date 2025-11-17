@@ -1,0 +1,201 @@
+# Business Agent Chat - Git Ignore File
+
+# ═══════════════════════════════════════════════════════════
+# Logs and Runtime Files
+# ═══════════════════════════════════════════════════════════
+
+# Application logs
+logs/
+*.log
+
+# Chat history (contains user data)
+chat_*.txt
+
+# Temporary files
+*.tmp
+*.temp
+
+# ═══════════════════════════════════════════════════════════
+# Build Artifacts
+# ═══════════════════════════════════════════════════════════
+
+# Compiled executable
+BusinessAgentChat.exe
+*.exe
+
+# Desktop shortcuts (user-specific)
+*.lnk
+
+# ═══════════════════════════════════════════════════════════
+# User-Specific Configuration
+# ═══════════════════════════════════════════════════════════
+
+# Local configuration overrides
+config.local.json
+*.local.json
+
+# User preferences
+.user
+user-settings.json
+
+# ═══════════════════════════════════════════════════════════
+# IDE and Editor Files
+# ═══════════════════════════════════════════════════════════
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# JetBrains IDEs (IntelliJ, WebStorm, etc.)
+.idea/
+*.iml
+*.iws
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# ═══════════════════════════════════════════════════════════
+# Operating System Files
+# ═══════════════════════════════════════════════════════════
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msm
+*.msp
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ═══════════════════════════════════════════════════════════
+# PowerShell
+# ═══════════════════════════════════════════════════════════
+
+# PowerShell Gallery cache
+PSGalleryCache/
+
+# Azure PowerShell context
+*.azure/
+
+# ═══════════════════════════════════════════════════════════
+# Git and Version Control
+# ═══════════════════════════════════════════════════════════
+
+# Git merge files
+*.orig
+
+# ═══════════════════════════════════════════════════════════
+# Backup Files
+# ═══════════════════════════════════════════════════════════
+
+# Backup files
+*.bak
+*.backup
+*.old
+*_backup/
+
+# ═══════════════════════════════════════════════════════════
+# Sensitive Data
+# ═══════════════════════════════════════════════════════════
+
+# Credentials and secrets
+*.credentials
+secrets.json
+.env
+.env.local
+
+# API keys
+apikeys.json
+*.key
+*.pem
+
+# ═══════════════════════════════════════════════════════════
+# Distribution and Packaging
+# ═══════════════════════════════════════════════════════════
+
+# Distribution packages
+dist/
+build/
+*.zip
+*.tar.gz
+
+# Installation packages
+*.msi
+*.msix
+
+# ═══════════════════════════════════════════════════════════
+# Test and Development
+# ═══════════════════════════════════════════════════════════
+
+# Test results
+TestResults/
+test-output/
+
+# Coverage reports
+coverage/
+*.coverage
+
+# Debug output
+debug.log
+debug/
+
+# ═══════════════════════════════════════════════════════════
+# Documentation Generation
+# ═══════════════════════════════════════════════════════════
+
+# Generated documentation
+docs/_build/
+site/
+
+# ═══════════════════════════════════════════════════════════
+# Exceptions (Files to Keep)
+# ═══════════════════════════════════════════════════════════
+
+# Keep the default config file
+!config.json
+
+# Keep documentation
+!README.md
+!BUSINESS_USER_GUIDE.md
+!IT_ADMIN_GUIDE.md
+
+# Keep scripts
+!scripts/
+
+# Keep agent configurations
+!.github/
+
+# Keep example/template files
+!*.example
+!*.template
